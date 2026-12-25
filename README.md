@@ -59,88 +59,11 @@ Chatterly/
 
 ---
 
-## 🚀 Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/chatterly.git
-cd chatterly
-```
-
-### 2. Install dependencies
-
-```bash
-cd server
-npm install
-```
-
-Open another terminal:
-
-```bash
-cd client
-npm install
-```
-
-### 3. Configure environment variables
-
-Create a `.env` file in the server directory:
-
-```env
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-PORT=5000
-```
-
-Use your own MongoDB connection string and a strong JWT secret.
-
-### 4. Start the application
-
-Start the backend using its configured development script:
-
-```bash
-cd server
-npm run dev
-```
-
-Start the frontend in another terminal:
-
-```bash
-cd client
-npm run dev
-```
-
-Open the local URL provided by Vite in your browser.
-
----
-
-## 📸 Screenshots
-
-Add screenshots of your application here.
-
-| Login Page | Chat Interface |
-|---|---|
-| Add login screenshot | Add chat screenshot |
-
----
-
-## 🔮 Future Improvements
-
-- Message editing.
-- Typing indicators.
-- Voice and video calling.
-- Message search.
-- User profile customization.
-- Cloud-based file storage.
-- Push notifications.
-
----
-
 ## 👨‍💻 Author
 
-**Your Name**
+**Kartikey Dwivedi**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/kartikeydwivedi15
 
 ---
 
